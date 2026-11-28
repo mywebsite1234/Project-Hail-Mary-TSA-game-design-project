@@ -42,7 +42,7 @@ if objGame.varLives > 0
 
 //draw coin GUI
 draw_sprite(sprCoinGUI,0,varVx+200, varVy+15)
-draw_set_colour(c_yellow)
+draw_set_colour(c_black)
 draw_set_font(fnGUI)
 draw_text(varVx+238, varVy+9, string(objGame.varCoinAmount))
 

@@ -4,7 +4,11 @@ if global.bat_pickup and global.bat_type == "rusty" {
 	global.bat_pickup = false
 }
 
-if varIsActive and object_exists(objPlayerSmall) {
-	x = objPlayerSmall.x + 15
-	y = objPlayerSmall.y
-}
+if varIsActive and object_exists(objPlayerSmall) 
+{
+	if instance_exists(objPlayerSmall)
+	{
+		x = objPlayerSmall.x + 15
+		y = objPlayerSmall.y
+	}
+}	
