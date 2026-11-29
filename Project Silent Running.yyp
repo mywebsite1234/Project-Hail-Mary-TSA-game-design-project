@@ -186,6 +186,7 @@
     {"id":{"name":"sprRustyJetpack","path":"sprites/sprRustyJetpack/sprRustyJetpack.yy",},},
     {"id":{"name":"sprRustySlingshot","path":"sprites/sprRustySlingshot/sprRustySlingshot.yy",},},
     {"id":{"name":"sprRustySlingShotUI","path":"sprites/sprRustySlingShotUI/sprRustySlingShotUI.yy",},},
+    {"id":{"name":"sprSlingAttack","path":"sprites/sprSlingAttack/sprSlingAttack.yy",},},
     {"id":{"name":"sprSpikedBat","path":"sprites/sprSpikedBat/sprSpikedBat.yy",},},
     {"id":{"name":"sprStart","path":"sprites/sprStart/sprStart.yy",},},
     {"id":{"name":"sprSteelBat","path":"sprites/sprSteelBat/sprSteelBat.yy",},},
