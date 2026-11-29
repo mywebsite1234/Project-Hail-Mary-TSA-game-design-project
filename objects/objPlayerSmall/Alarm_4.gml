@@ -1,0 +1,1 @@
+draw_temp_text("Well my data tells me that the rocket case is located somewhere around here", 3.5)
