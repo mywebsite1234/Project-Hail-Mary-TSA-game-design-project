@@ -1,0 +1,1 @@
+objPlayerSmall.varCanDamage = true

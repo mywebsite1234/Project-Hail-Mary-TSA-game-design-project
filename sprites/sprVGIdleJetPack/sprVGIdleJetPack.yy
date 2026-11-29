@@ -28,8 +28,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Virtual Guy",
-    "path":"folders/Sprites/Player/Virtual Guy.yy",
+    "name":"VGWithJetPack",
+    "path":"folders/Sprites/Player/Virtual Guy/VGWithJetPack.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

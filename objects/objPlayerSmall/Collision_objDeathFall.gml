@@ -6,3 +6,7 @@ objPlayerSmall.y = ystart
 varX = objPlayerSmall.x
 varY = objPlayerSmall.y
 objGame.varLives--
+if objGame.varLives = 0
+{
+	instance_change(objPlayerDead, true)
+}
