@@ -4,6 +4,7 @@ if varAttacking = false
 	{
 		objGame.varLives--
 		varCanGetHit = false
+		alarm_set(1, 45)
 		if objGame.varLives = 0
 		{
 			instance_change(objPlayerDead, true)
