@@ -7,4 +7,5 @@ if place_meeting(x+self.hspeed, y, objEnemyTurnAround)
 if self.varHealth <= 0
 {
 	instance_destroy(self)
+	instance_create_layer(self.x, self.y-15, "ItemLayer", objArtemisJuice)
 }

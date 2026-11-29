@@ -1,13 +1,15 @@
 /// @description Open Menu
-if objPlayerSmall.varMenuOpened = false
+if objGame.varUnlockedBat and objGame.varUnlockedSling
 {
-	objPlayerSmall.varMenuOpened = true
+	if objPlayerSmall.varMenuOpened = false
+	{
+		objPlayerSmall.varMenuOpened = true
+	}
+	else
+	{
+		objPlayerSmall.varMenuOpened = false
+	}
 }
-else
-{
-	objPlayerSmall.varMenuOpened = false
-}
-
 
 
 

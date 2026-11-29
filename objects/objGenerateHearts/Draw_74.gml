@@ -44,6 +44,8 @@ if objGame.varLives > 0
 draw_sprite(sprCoinGUI,0,varVx+200, varVy+15)
 draw_set_colour(c_yellow)
 draw_set_font(fnGUI)
+draw_set_halign(fa_left)
+draw_set_valign(fa_top)
 draw_text(varVx+238, varVy+9, string(objGame.varCoinAmount))
 
 //draw Artemis Juice Amount
@@ -61,4 +63,36 @@ if instance_exists(objPlayerSmall)
 {
 	draw_healthbar(varVx+68, varVy+68, varVx+239, varVy+90, objGame.varJuiceAmount, c_dkgray, c_orange, c_silver, 0, true, false)
 	draw_sprite(sprJuiceOutline,0, varVx+68, varVy+68)
+}
+
+//draw rocket pieces
+if instance_exists(objPlayerSmall)
+{
+	if objGame.varFirstPiece = false
+	{
+		draw_sprite(sprRocketCaseUIShadow, 0, varVx+675, varVy)
+	}
+	else
+	{
+		draw_sprite(sprRocketCaseUI, 0, varVx+675, varVy)
+	}
+	
+	if objGame.varSecondPiece = false
+	{
+		draw_sprite(sprThrustersUIShadow, 0, varVx+750, varVy+20)
+	}
+	else
+	{
+		draw_sprite(sprThrustersUI, 0, varVx+750, varVy+20)
+	}
+	
+	if objGame.varThirdPiece = false
+	{
+		draw_sprite(sprRocketEngineUIShadow, 0, varVx+825, varVy)
+	}
+	else
+	{
+		draw_sprite(sprRocketEngineUI, 0, varVx+825, varVy)
+	}
+	
 }

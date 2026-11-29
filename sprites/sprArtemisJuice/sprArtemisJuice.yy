@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"sprArtemisJuice",
   "bboxMode":0,
-  "bbox_bottom":17,
-  "bbox_left":4,
-  "bbox_right":13,
+  "bbox_bottom":29,
+  "bbox_left":7,
+  "bbox_right":22,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":18,
+  "height":30,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"5b810a24-ed93-4bdf-975c-8a7fe5659b7f","blendMode":0,"displayName":"default","isLocked":false,"name":"5b810a24-ed93-4bdf-975c-8a7fe5659b7f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":18,
+  "width":30,
 }

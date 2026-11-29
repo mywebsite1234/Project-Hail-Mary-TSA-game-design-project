@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"VGWithBat",
-    "path":"folders/Sprites/Player/Virtual Guy/VGWithBat.yy",
+    "name":"Rusty",
+    "path":"folders/Sprites/Player/Virtual Guy/VGWithBat/Rusty.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
