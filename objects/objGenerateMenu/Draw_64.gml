@@ -45,7 +45,6 @@ if instance_exists(objPlayerSmall)
 		draw_set_colour(c_yellow)
 		draw_text(varVx+513, varVy+338, string(varUpgradeAmountSling))
 		draw_text(varVx+283, varVy+338, string(varUpgradeAmountBat))
-		draw_rectangle(varVx+470, varVy+120, varVx+630, varVy+280, true)
 		
 		//Clickable buttons for GUI
 		
