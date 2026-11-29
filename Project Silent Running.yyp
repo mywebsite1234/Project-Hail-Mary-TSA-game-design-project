@@ -95,6 +95,7 @@
     {"id":{"name":"objWallHorizontalMovingReverse","path":"objects/objWallHorizontalMovingReverse/objWallHorizontalMovingReverse.yy",},},
     {"id":{"name":"objWallVerticalMoving","path":"objects/objWallVerticalMoving/objWallVerticalMoving.yy",},},
     {"id":{"name":"rmFirst","path":"rooms/rmFirst/rmFirst.yy",},},
+    {"id":{"name":"rmGameOver","path":"rooms/rmGameOver/rmGameOver.yy",},},
     {"id":{"name":"rmIntro","path":"rooms/rmIntro/rmIntro.yy",},},
     {"id":{"name":"rmSmallerWorld","path":"rooms/rmSmallerWorld/rmSmallerWorld.yy",},},
     {"id":{"name":"rmStory","path":"rooms/rmStory/rmStory.yy",},},
@@ -130,6 +131,7 @@
     {"id":{"name":"sprFireballCharge","path":"sprites/sprFireballCharge/sprFireballCharge.yy",},},
     {"id":{"name":"sprFireballImpact","path":"sprites/sprFireballImpact/sprFireballImpact.yy",},},
     {"id":{"name":"sprFireCrackerSlingshot","path":"sprites/sprFireCrackerSlingshot/sprFireCrackerSlingshot.yy",},},
+    {"id":{"name":"sprGameOver","path":"sprites/sprGameOver/sprGameOver.yy",},},
     {"id":{"name":"sprHorizontalGras","path":"sprites/sprHorizontalGras/sprHorizontalGras.yy",},},
     {"id":{"name":"sprHorizontalGras1","path":"sprites/sprHorizontalGras1/sprHorizontalGras1.yy",},},
     {"id":{"name":"sprHudBackground","path":"sprites/sprHudBackground/sprHudBackground.yy",},},
@@ -217,6 +219,7 @@
     {"roomId":{"name":"rmFirst","path":"rooms/rmFirst/rmFirst.yy",},},
     {"roomId":{"name":"rmStory","path":"rooms/rmStory/rmStory.yy",},},
     {"roomId":{"name":"rmSmallerWorld","path":"rooms/rmSmallerWorld/rmSmallerWorld.yy",},},
+    {"roomId":{"name":"rmGameOver","path":"rooms/rmGameOver/rmGameOver.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
