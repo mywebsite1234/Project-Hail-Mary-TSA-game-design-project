@@ -12,3 +12,7 @@ if objGame.varLives > 0 {
 	varX = objPlayerSmall.x
 	varY = objPlayerSmall.y
 }
+else
+{
+	room_goto(rmGameOver)
+}
