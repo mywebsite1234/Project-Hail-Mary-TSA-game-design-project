@@ -288,23 +288,75 @@ if keyboard_check(vk_shift) and not global.shift_pressed
 
 if place_meeting(self.x, self.y, objRustyBat)
 {
-	varCanPickup = true
+	varCanPickupBat = true
 }
 else
 {
-	varCanPickup = false
+	varCanPickupBat = false
+}
+
+if place_meeting(self.x, self.y, objRustySlingShot)
+{
+	varCanPickupSling = true
+}
+else
+{
+	varCanPickupSling = false
 }
 
 if varHasBat = true
 {
-	varSPRIdle = sprVGIdleWithBat		//this sprite's mask is used for non-attacking sprites
-	varSPRWalking = sprVGRunWithBat			//walking sprite
-	varSPRRunning = sprVGRunWithBat	//running sprite
-	varSPRJumpUp = sprVGJumpWithBat	//uump sprite
-	varSPRJumpUp2 =sprVGJumpWithBat	//you can have a different spr on the double jump
-	varSPRJumpDown = sprVGFallWithBat	//sprite for downside of jump
-	varSPRAttack = sprVGAttackBat//default attack sprite - can be changed during the game
-	mask_index = varSPRIdle
+	if objGame.varBatLevel = 1
+	{
+		varSPRIdle = sprVGIdleWithBat			//this sprite's mask is used for non-attacking sprites
+		varSPRWalking = sprVGRunWithBat			//walking sprite
+		varSPRRunning = sprVGRunWithBat			//running sprite
+		varSPRJumpUp = sprVGJumpWithBat			//uump sprite
+		varSPRJumpUp2 =sprVGJumpWithBat			//you can have a different spr on the double jump
+		varSPRJumpDown = sprVGFallWithBat		//sprite for downside of jump
+		varSPRAttack = sprVGAttackBat			//default attack sprite - can be changed during the game
+		mask_index = varSPRIdle
+	}
+	
+	if objGame.varBatLevel = 2
+	{
+		varSPRIdle = sprVGIdleWithBatW			//this sprite's mask is used for non-attacking sprites
+		varSPRWalking = sprVGRunWithBatW		//walking sprite
+		varSPRRunning = sprVGRunWithBatW		//running sprite
+		varSPRJumpUp = sprVGJumpWithBatW		//uump sprite
+		varSPRJumpUp2 =sprVGJumpWithBatW		//you can have a different spr on the double jump
+		varSPRJumpDown = sprVGFallWithBatW		//sprite for downside of jump
+		varSPRAttack = sprVGAttackBatWooden		//default attack sprite - can be changed during the game
+		mask_index = varSPRIdle
+	}
+}
+
+if varHasSlingShot = true
+{
+	if objGame.varSlingShotLevel = 1
+	{
+		varSPRIdle = sprVGIdleWithSlingShot		//this sprite's mask is used for non-attacking sprites
+		varSPRWalking = sprVGRunWithSlingShot	//walking sprite
+		varSPRRunning = sprVGRunWithSlingShot	//running sprite
+		varSPRJumpUp = sprVGJumpSlingShot		//uump sprite
+		varSPRJumpUp2 =sprVGJumpSlingShot		//you can have a different spr on the double jump
+		varSPRJumpDown = sprVGFallSlingShot		//sprite for downside of jump
+		varSPRAttack = sprSlingAttack			//default attack sprite - can be changed during the game
+		mask_index = varSPRIdle
+	}
+	
+	if objGame.varSlingShotLevel = 2
+	{
+		varSPRIdle = sprVGIdleWithSlingShotW	//this sprite's mask is used for non-attacking sprites
+		varSPRWalking = sprVGRunWithSlingShotW	//walking sprite
+		varSPRRunning = sprVGRunWithSlingShotW	//running sprite
+		varSPRJumpUp = sprVGJumpSlingShotW		//uump sprite
+		varSPRJumpUp2 =sprVGJumpSlingShotW		//you can have a different spr on the double jump
+		varSPRJumpDown = sprVGFallSlingShotW	//sprite for downside of jump
+		varSPRAttack = sprSlingAttackWooden		//default attack sprite - can be changed during the game
+		mask_index = varSPRIdle
+	}
+	
 }
 
 varJetPackOn = false
