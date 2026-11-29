@@ -1,5 +1,5 @@
 
-if global.bat_pickup and global.bat_type == "rusty" {
+/*if global.bat_pickup and global.bat_type == "rusty" {
 	varIsActive = true
 	global.bat_pickup = false
 }
@@ -12,3 +12,5 @@ if varIsActive and object_exists(objPlayerSmall)
 		y = objPlayerSmall.y
 	}
 }	
+/*
+

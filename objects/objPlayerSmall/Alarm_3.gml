@@ -1,0 +1,1 @@
+objPlayerSmall.varSpriteOverride = false

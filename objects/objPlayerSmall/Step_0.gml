@@ -286,6 +286,25 @@ if keyboard_check(vk_shift) and not global.shift_pressed
 	global.shift_pressed = true
 }
 
+if place_meeting(self.x, self.y, objRustyBat)
+{
+	varCanPickup = true
+}
+else
+{
+	varCanPickup = false
+}
 
+if varHasBat = true
+{
+	varSPRIdle = sprVGIdleWithBat		//this sprite's mask is used for non-attacking sprites
+	varSPRWalking = sprVGRunWithBat			//walking sprite
+	varSPRRunning = sprVGRunWithBat	//running sprite
+	varSPRJumpUp = sprVGJumpWithBat	//uump sprite
+	varSPRJumpUp2 =sprVGJumpWithBat	//you can have a different spr on the double jump
+	varSPRJumpDown = sprVGFallWithBat	//sprite for downside of jump
+	varSPRAttack = sprVGAttackBat//default attack sprite - can be changed during the game
+	mask_index = varSPRIdle
+}
 
 varJetPackOn = false

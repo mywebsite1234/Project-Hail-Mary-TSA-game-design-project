@@ -16,3 +16,8 @@ if instance_exists(objPlayerSmall)
 		}
 	}
 }
+
+if self.varHealth <= 0
+{
+	instance_destroy(self)
+}

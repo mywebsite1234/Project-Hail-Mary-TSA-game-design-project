@@ -23,7 +23,7 @@ if objGame.varCanUseJetPack = true
 	varSPRJumpUp = sprVGJumpJetPack		//uump sprite
 	varSPRJumpUp2 =sprVGJumpJetPack		//you can have a different spr on the double jump
 	varSPRJumpDown = sprVGFallJetPack	//sprite for downside of jump
-	varSPRAttack = sprVGRunJetPack	//default attack sprite - can be changed during the game
+	varSPRAttack = sprVGAttackBat	//default attack sprite - can be changed during the game
 	mask_index = varSPRIdle
 }
 else
@@ -34,7 +34,7 @@ else
 	varSPRJumpUp = sprVGJump		//uump sprite
 	varSPRJumpUp2 =sprVGJump		//you can have a different spr on the double jump
 	varSPRJumpDown = sprVGFall	//sprite for downside of jump
-	varSPRAttack = sprVGRun	//default attack sprite - can be changed during the game
+	varSPRAttack = sprVGAttackBat	//default attack sprite - can be changed during the game
 	mask_index = varSPRIdle 
 }
 //These variables are maintained by the step event

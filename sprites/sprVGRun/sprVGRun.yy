@@ -30,7 +30,7 @@
   ],
   "name":"sprVGRun",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Virtual Guy",
     "path":"folders/Sprites/Player/Virtual Guy.yy",
@@ -104,7 +104,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":15,
-    "yorigin":17,
+    "yorigin":18,
   },
   "swatchColours":null,
   "swfPrecision":2.525,

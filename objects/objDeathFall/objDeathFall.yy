@@ -32,5 +32,5 @@
     "path":"sprites/sprDeathFall/sprDeathFall.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }
