@@ -40,6 +40,7 @@
     {"$GMObjectProperty":"v2","%Name":"varSlingShotLevel","filters":[],"listItems":[],"multiselect":false,"name":"varSlingShotLevel","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"varUnlockedBat","filters":[],"listItems":[],"multiselect":false,"name":"varUnlockedBat","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"varUnlockedSling","filters":[],"listItems":[],"multiselect":false,"name":"varUnlockedSling","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"varBallAmount","filters":[],"listItems":[],"multiselect":false,"name":"varBallAmount","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"10","varType":0,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

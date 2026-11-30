@@ -21,4 +21,5 @@ if self.varHealth <= 0
 {
 	instance_destroy(self)
 	instance_create_layer(self.x, self.y-15, "ItemLayer", objArtemisJuice)
+	objGame.varBallAmount+=2
 }

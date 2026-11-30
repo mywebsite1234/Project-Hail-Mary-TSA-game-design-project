@@ -75,6 +75,7 @@
     {"$GMObjectProperty":"v2","%Name":"varCanPickupBat","filters":[],"listItems":[],"multiselect":false,"name":"varCanPickupBat","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"varCanPickupSling","filters":[],"listItems":[],"multiselect":false,"name":"varCanPickupSling","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"varHasSlingShot","filters":[],"listItems":[],"multiselect":false,"name":"varHasSlingShot","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"varCanShoot","filters":[],"listItems":[],"multiselect":false,"name":"varCanShoot","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"True","varType":3,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

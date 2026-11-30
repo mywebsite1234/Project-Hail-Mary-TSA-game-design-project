@@ -96,3 +96,24 @@ if instance_exists(objPlayerSmall)
 	}
 	
 }
+
+//draw Ball Amount
+if instance_exists(objPlayerSmall)
+{
+	if objGame.varUnlockedSling = true and objPlayerSmall.varHasSlingShot = true
+	{
+		if objGame.varSlingShotLevel = 1
+		{
+			draw_sprite(sprRustyBallBig, 0, varVx+50, varVy+390)
+			draw_set_font(fnBallAmount)
+			draw_text(varVx+5, varVy+390, string(objGame.varBallAmount))
+		}
+
+		if objGame.varSlingShotLevel = 2
+		{
+			draw_sprite(sprWoodenBallBig, 0, varVx+50, varVy+390)
+			draw_set_font(fnBallAmount)
+			draw_text(varVx+5, varVy+390, string(objGame.varBallAmount))
+		}
+	}
+}
