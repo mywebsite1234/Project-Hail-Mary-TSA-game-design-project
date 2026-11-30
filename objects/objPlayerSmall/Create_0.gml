@@ -57,6 +57,6 @@ global.bat_pickup = false
 global.bat_type = "rusty"
 global.varTalk = false
 
-
+audio_play_sound(Game_Design_BackGround, 0, -1)
 
 

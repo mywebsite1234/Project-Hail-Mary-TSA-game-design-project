@@ -125,6 +125,7 @@
     {"id":{"name":"seqIntro2","path":"sequences/seqIntro2/seqIntro2.yy",},},
     {"id":{"name":"seqSplash","path":"sequences/seqSplash/seqSplash.yy",},},
     {"id":{"name":"seqStory","path":"sequences/seqStory/seqStory.yy",},},
+    {"id":{"name":"Game_Design_BackGround","path":"sounds/Game_Design_BackGround/Game_Design_BackGround.yy",},},
     {"id":{"name":"sprA","path":"sprites/sprA/sprA.yy",},},
     {"id":{"name":"sprAbductorsLogo","path":"sprites/sprAbductorsLogo/sprAbductorsLogo.yy",},},
     {"id":{"name":"sprAlienMonsterAttackBall","path":"sprites/sprAlienMonsterAttackBall/sprAlienMonsterAttackBall.yy",},},
