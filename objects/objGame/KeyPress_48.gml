@@ -1,0 +1,1 @@
+varCoinAmount = 100
