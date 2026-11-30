@@ -113,6 +113,7 @@ if instance_exists(objPlayerSmall)
 		{
 			draw_sprite(sprWoodenBallBig, 0, varVx+50, varVy+390)
 			draw_set_font(fnBallAmount)
+			draw_set_colour(c_white)
 			draw_text(varVx+5, varVy+390, string(objGame.varBallAmount))
 		}
 	}
