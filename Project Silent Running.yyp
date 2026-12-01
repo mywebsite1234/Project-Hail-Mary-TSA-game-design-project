@@ -73,6 +73,7 @@
     {"id":{"name":"fntStats","path":"fonts/fntStats/fntStats.yy",},},
     {"id":{"name":"fnUpgrade","path":"fonts/fnUpgrade/fnUpgrade.yy",},},
     {"id":{"name":"ntLogCommand","path":"notes/ntLogCommand/ntLogCommand.yy",},},
+    {"id":{"name":"ntStupid","path":"notes/ntStupid/ntStupid.yy",},},
     {"id":{"name":"objAbsentGame","path":"objects/objAbsentGame/objAbsentGame.yy",},},
     {"id":{"name":"objArtemisCoin","path":"objects/objArtemisCoin/objArtemisCoin.yy",},},
     {"id":{"name":"objArtemisJuice","path":"objects/objArtemisJuice/objArtemisJuice.yy",},},

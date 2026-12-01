@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"ntStupid",
+  "name":"ntStupid",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
