@@ -1,4 +1,4 @@
 
 if room == rmIntro {
-	room_goto(rmSmallerWorld)
+	room_goto(rmLevel1)
 }

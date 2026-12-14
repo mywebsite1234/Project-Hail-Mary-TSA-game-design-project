@@ -1,1 +1,1 @@
-room_goto(rmToBeContinued)
+room_goto(rmLevel2)
