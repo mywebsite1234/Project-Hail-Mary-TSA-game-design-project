@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"sprCrackedRock",
   "bboxMode":0,
-  "bbox_bottom":41,
+  "bbox_bottom":167,
   "bbox_left":0,
-  "bbox_right":61,
+  "bbox_right":247,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":48,
+  "height":192,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"b920ad19-fa4c-4cdd-835e-b9a6ca6bf326","blendMode":0,"displayName":"default","isLocked":false,"name":"b920ad19-fa4c-4cdd-835e-b9a6ca6bf326","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":64,
+  "width":256,
 }
